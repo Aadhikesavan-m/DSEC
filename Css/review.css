@@ -1,0 +1,99 @@
+.rev-head{
+    text-align: center;
+    font-size: 2rem;
+    color:#0B1D51;
+    margin-bottom: 20px; 
+}
+
+.overall-review {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.write-rev {
+    cursor: pointer;
+    color: rgb(0, 0, 0);
+    background-color: rgb(46, 179, 232);
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.review-card { 
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.card{
+     background-color: #f9f9f9;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.card-date {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.card-content {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-top: 15px;
+}
+
+.card-foot-1 {
+    display: flex;
+    gap: 20px;
+}
+
+.card-footer i{
+    cursor: pointer;
+}
+
+.card-likes i:hover{
+    color: #ff4081;
+}
+
+.card-comments i:hover{
+    color: #55d6fd;
+}   
+
+.class-share i:hover{
+    color: #ff9800;
+}
+
+.card-bookmark i:hover{
+    color: #4caf50;
+}
